@@ -1,0 +1,43 @@
+﻿<Window x:Class="FileSystemApp.Windows.CreateFileWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FileSystemApp.Windows"
+        mc:Ignorable="d"
+            Title="📂 Создать файл" Height="300" Width="350" 
+    WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+
+    <Grid Margin="20,20,20,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="25"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="40"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Имя файла:"  />
+        <TextBox Name="NameTb" Grid.Row="2" Height="30"  />
+
+        <TextBlock Grid.Row="4" Text="Тип файла:"  />
+        <TextBox Name="TipeTb" Grid.Row="6" Height="30"  />
+        
+
+        <TextBlock Name="ErrorTb" Grid.Row="8"  />
+
+        <Button Grid.Row="10"  VerticalAlignment="Center" HorizontalAlignment="Left" Margin="10 0 0 0"
+            Name="CancelBtn" Content="Отмена" Click="CancelBtn_Click" />
+
+        <Button Grid.Row="10"  VerticalAlignment="Center" HorizontalAlignment="Right" Margin="0 0 10 0"
+            Name="OkBtn" Content="Создать" Click="OkBtn_Click"/>
+
+
+    </Grid>
+</Window>
